@@ -1,16 +1,36 @@
-## Hi there 👋
+👋 Hi, I'm **Sarthak Gaikwad**
 
-<!--
-**Sarthak2121006/Sarthak2121006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineering Student passionate about building software that solves real-world problems and continuously learning new technologies.
 
-Here are some ideas to get you started:
+👀 **Interests**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🤖 Artificial Intelligence & Agentic AI
+* 🌐 Computer Networking
+* 🔐 Cybersecurity
+* 💡 Data Structures & Algorithms
+* 🚀 Open Source
+
+🌱 **Currently Learning**
+
+* Data Structures & Algorithms (DSA)
+* Computer Networking (CCNA)
+* Cybersecurity & Ethical Hacking
+* Artificial Intelligence & Machine Learning
+* Backend Development
+
+🎯 **Current Goals**
+
+* Build impactful AI-powered applications
+* Strengthen problem-solving skills
+* Master Networking and Cybersecurity
+* Explore modern software development
+* Contribute meaningful projects to my GitHub
+
+📫 **Connect With Me**
+
+* LinkedIn: *Your LinkedIn*
+* Email: *Your Email*
+
+💭 **Developer Mindset**
+
+*"Curiosity drives learning, consistency builds expertise, and every project is a step toward becoming a better engineer."* 🚀
