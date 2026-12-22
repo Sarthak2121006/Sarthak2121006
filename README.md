@@ -1,168 +1,150 @@
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Sarthak Gaikwad</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sarthak%20Gaikwad&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineering%20Student%20%7C%20Developer%20%7C%20Security%20Enthusiast&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Sarthak Gaikwad"/>
 
-<h3 align="center">
-Computer Engineering Student · Software Development · Cybersecurity & Networking · AI & Automation
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Development;Cybersecurity+%26+Networking;AI+%26+Workflow+Automation;Open+to+Internship+Opportunities" alt="Focus areas"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sarthak-gaikwad-679a07327">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gaikwadsarthak26@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Sarthak2121006">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-gaikwad-679a07327)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaikwadsarthak26@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sarthak2121006)
+
+<img src="https://komarev.com/ghpvc/?username=Sarthak2121006&style=flat-square&color=2F81F7&label=Profile+Views" alt="Profile views"/>
+
+</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Pursuing B.E. in Computer Engineering at NBN Sinhgad Technical Institutes Campus, Pune.
-- 💻 Passionate about building secure, intelligent and practical software solutions.
-- 💼 Completed an Android Development Internship at Jalgi Technologies Pvt. Ltd.
-- 🔭 Interested in Web Development, Android Development, Cybersecurity, Networking and AI.
-- 🌱 Currently strengthening my skills in DSA, Backend Development, Machine Learning and Ethical Hacking.
-- ⚙️ Exploring workflow automation and emerging technologies.
-- 📍 Based in Pune, Maharashtra, India.
-- 📫 Reach me at **gaikwadsarthak26@gmail.com**
-- 🤝 Open to internship opportunities, technical collaborations and open-source contributions.
+I'm a Computer Engineering student from **Pune, India**, passionate about building **secure, intelligent and practical** software.
+
+- 🎓 Pursuing **B.E. in Computer Engineering** at NBN Sinhgad Technical Institutes Campus
+- 💼 Completed an **Android Development Internship** at Jalgi Technologies Pvt. Ltd.
+- 🔭 Interested in Web, Android, Cybersecurity, Networking and AI
+- 🌱 Strengthening DSA, Backend Development, Machine Learning and Ethical Hacking
+- 🤝 Open to **internships, technical collaborations and open-source contributions**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python"/>
+**Languages · Web · Backend**
 
-### Web & Backend Development
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,nodejs,express,flask" alt="Java, Python, HTML, CSS, JavaScript, Node.js, Express, Flask"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,flask"/>
+**Android · Databases · Tools**
 
-### Android Development
+<img src="https://skillicons.dev/icons?i=androidstudio,firebase,sqlite,git,github,vscode,linux,kali" alt="Android Studio, Firebase, SQLite, Git, GitHub, VS Code, Linux, Kali"/>
 
-<img src="https://skillicons.dev/icons?i=androidstudio,java,firebase"/>
+**AI · Machine Learning · Automation**
 
-<img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white"/>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0078D4?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-### AI, Machine Learning & Automation
+**Cybersecurity · Networking · Data**
 
-<img src="https://img.shields.io/badge/Machine_Learning-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=flat-square)
+![Log Analysis](https://img.shields.io/badge/Log_Analysis-475569?style=flat-square)
+![SIEM Basics](https://img.shields.io/badge/SIEM_Basics-334155?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square&logo=xml&logoColor=white)
 
-### Databases
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
-### Cybersecurity & Networking
-
-<img src="https://skillicons.dev/icons?i=linux,kali"/>
-
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Log_Analysis-475569?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SIEM_Basics-334155?style=for-the-badge"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio"/>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🛡️ **Women Safety Travel Monitoring Website** | Real-time travel monitoring platform featuring student registration, ETA tracking, safety check-ins and an admin dashboard. | Node.js, Express.js, SQLite, HTML, CSS, JavaScript |
-| 🔐 **Honeypot-Based Cybersecurity Project** | Honeypot system designed to capture attacker activity, analyze network logs and identify suspicious behavior. | Python, Linux, Log Analysis, Networking Tools |
-| 🏥 **MedFusion AI – Healthcare Platform** | AI-powered healthcare platform for disease prediction, symptom analysis and health insights using machine learning. | Python, Flask, Machine Learning, Streamlit, HTML, CSS, JavaScript |
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3 align="center">🛡️ Women Safety Travel Monitor</h3>
+<p>Real-time travel monitoring with student registration, ETA tracking, safety check-ins and an admin dashboard.</p>
+<p><code>Node.js</code> <code>Express</code> <code>SQLite</code> <code>JavaScript</code> <code>HTML/CSS</code></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center">🔐 Cybersecurity Honeypot</h3>
+<p>Captures attacker activity, analyzes network logs and identifies suspicious behavior.</p>
+<p><code>Python</code> <code>Linux</code> <code>Log Analysis</code> <code>Networking</code></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center">🏥 MedFusion AI</h3>
+<p>Healthcare platform for disease prediction, symptom analysis and health insights using machine learning.</p>
+<p><code>Python</code> <code>Flask</code> <code>ML</code> <code>Streamlit</code> <code>JavaScript</code></p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 Internship Experience
+## 💼 Experience
 
-### Android Development Intern
-**Jalgi Technologies Pvt. Ltd.**
+### Android Development Intern · Jalgi Technologies Pvt. Ltd.
 
-- Worked on Android application development using Java and XML.
-- Gained practical experience with Android Studio and mobile UI design.
-- Integrated Firebase Realtime Database into Android applications.
-- Strengthened practical software development and problem-solving skills.
+- Worked on Android application development using **Java and XML**
+- Integrated **Firebase Realtime Database** into Android applications
+- Gained hands-on experience with **Android Studio** and mobile UI design
+- Strengthened software development and problem-solving skills
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Duration / Score |
-| :--- | :--- | :--- |
-| **B.E. Computer Engineering** | NBN Sinhgad Technical Institutes Campus, Pune (SPPU) | 2025 – 2028 (Pursuing) |
-| **Diploma in Computer Engineering** | Jayawantrao Sawant Polytechnic, Pune (MSBTE) | 2022 – 2025 · 89.66% |
-| **SSC** | Vishwakarma Vidyalaya, Pune | 2021 – 2022 · 87.20% |
+| Qualification | Institution | Duration | Score |
+| :--- | :--- | :---: | :---: |
+| **B.E. Computer Engineering** | NBN Sinhgad Technical Institutes Campus, Pune (SPPU) | 2025 – 2028 | Pursuing |
+| **Diploma in Computer Engineering** | Jayawantrao Sawant Polytechnic, Pune (MSBTE) | 2022 – 2025 | **89.66%** |
+| **SSC** | Vishwakarma Vidyalaya, Pune | 2021 – 2022 | **87.20%** |
 
----
+<details>
+<summary><b>📖 Relevant Coursework</b></summary>
+<br/>
 
-## 📚 Technical Interests & Learning
+Data Structures & Algorithms · Operating Systems · Computer Networks · Database Management Systems · Web Technologies
 
-| Domain | Focus Areas |
-| :--- | :--- |
-| 🤖 Artificial Intelligence & ML | Machine Learning, intelligent applications and data analysis |
-| 🌐 Computer Networking | TCP/IP, IP addressing, subnetting and network troubleshooting |
-| 🔐 Cybersecurity | Ethical hacking, log analysis, Linux and SIEM fundamentals |
-| 💻 Software Development | Web applications, backend development and Android development |
-| 💡 Data Structures & Algorithms | Problem solving and algorithmic thinking |
-| ⚙️ Workflow Automation | n8n and Python-based automation |
-| 🚀 Open Source | Collaborative development and practical contributions |
-
----
-
-## 📖 Relevant Coursework
-
-- Data Structures & Algorithms
-- Operating Systems
-- Computer Networks
-- Database Management Systems
-- Web Technologies
+</details>
 
 ---
 
 ## 🎯 Current Goals
 
-- 🧠 Build impactful AI-powered applications.
-- 💻 Strengthen backend development and software engineering skills.
-- 🔐 Develop expertise in Networking and Cybersecurity.
-- 💡 Improve problem-solving and algorithmic thinking.
-- ⚙️ Explore intelligent workflow automation.
-- 🌍 Contribute to meaningful open-source projects.
-- 🚀 Build secure and scalable real-world software solutions.
-- 💼 Secure a Software Development Internship.
+- [ ] Secure a Software Development Internship
+- [ ] Build impactful AI-powered applications
+- [ ] Deepen backend and software engineering skills
+- [ ] Develop expertise in Networking and Cybersecurity
+- [ ] Improve algorithmic thinking
+- [ ] Contribute to meaningful open-source projects
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Activity
 
-- 💼 **LinkedIn:** [Sarthak Gaikwad](https://www.linkedin.com/in/sarthak-gaikwad-679a07327)
-- 📧 **Email:** [gaikwadsarthak26@gmail.com](mailto:gaikwadsarthak26@gmail.com)
-- 🐙 **GitHub:** [Sarthak2121006](https://github.com/Sarthak2121006)
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Sarthak2121006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sarthak2121006&theme=tokyonight" width="100%" alt="GitHub contribution summary"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-### 💭 Developer Mindset
-
-*"Curiosity drives learning, consistency builds expertise, and every project is a step toward becoming a better engineer."*
+> *"Curiosity drives learning, consistency builds expertise, and every project is a step toward becoming a better engineer."*
 
 **Always open to learning, collaboration and new opportunities!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt=""/>
 
 </div>
