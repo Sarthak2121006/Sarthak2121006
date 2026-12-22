@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Sarthak Gaikwad</h1>
 
 <h3 align="center">
-Computer Engineering Student · AI & ML Enthusiast · Cybersecurity & Networking · Backend Development
+Computer Engineering Student · Software Development · Cybersecurity & Networking · AI & Automation
 </h3>
 
 <p align="center">
@@ -21,14 +21,15 @@ Computer Engineering Student · AI & ML Enthusiast · Cybersecurity & Networking
 
 ## 🧑‍💻 About Me
 
-- 🎓 Pursuing B.E. in Computer Engineering.
-- 💻 Passionate about building software that solves real-world problems.
-- 🔭 Exploring Artificial Intelligence, Machine Learning, Cybersecurity and Backend Development.
-- 🌱 Currently learning DSA, Computer Networking (CCNA), Ethical Hacking and System Design.
-- 💡 Interested in problem solving, emerging technologies and open-source development.
-- 📍 Based in Pune, India.
+- 🎓 Pursuing B.E. in Computer Engineering at NBN Sinhgad Technical Institutes Campus, Pune.
+- 💻 Passionate about building secure, intelligent and practical software solutions.
+- 💼 Completed an Android Development Internship at Jalgi Technologies Pvt. Ltd.
+- 🔭 Interested in Web Development, Android Development, Cybersecurity, Networking and AI.
+- 🌱 Currently strengthening my skills in DSA, Backend Development, Machine Learning and Ethical Hacking.
+- ⚙️ Exploring workflow automation and emerging technologies.
+- 📍 Based in Pune, Maharashtra, India.
 - 📫 Reach me at **gaikwadsarthak26@gmail.com**
-- 🤝 Open to Software Development Internships and Open Source Collaborations.
+- 🤝 Open to internship opportunities, technical collaborations and open-source contributions.
 
 ---
 
@@ -36,28 +37,46 @@ Computer Engineering Student · AI & ML Enthusiast · Cybersecurity & Networking
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python"/>
+<img src="https://skillicons.dev/icons?i=java,python"/>
 
 ### Web & Backend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,spring"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,flask"/>
 
-### Artificial Intelligence & Machine Learning
+### Android Development
 
-<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,java,firebase"/>
+
+<img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white"/>
+
+### AI, Machine Learning & Automation
+
+<img src="https://img.shields.io/badge/Machine_Learning-0078D4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+
+### Databases
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 
 ### Cybersecurity & Networking
 
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=linux,kali"/>
 
-### Databases & Development Tools
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Log_Analysis-475569?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SIEM_Basics-334155?style=for-the-badge"/>
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,idea"/>
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio"/>
 
 ---
 
@@ -65,47 +84,67 @@ Computer Engineering Student · AI & ML Enthusiast · Cybersecurity & Networking
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 📊 Sentiment Analysis | Text sentiment analysis and classification project | Python, Machine Learning |
-| 🛡️ Women Safety | Application focused on women's safety | Web Development |
-| 🤖 Python Chatbot | Interactive chatbot for automated conversations | Python |
-| ⚙️ Task Automation | Python scripts for automating repetitive tasks | Python |
-| 🔐 Ethical Hacking Knowledge Base | Cybersecurity concepts, ethical hacking notes and learning resources | Cybersecurity, Networking |
+| 🛡️ **Women Safety Travel Monitoring Website** | Real-time travel monitoring platform featuring student registration, ETA tracking, safety check-ins and an admin dashboard. | Node.js, Express.js, SQLite, HTML, CSS, JavaScript |
+| 🔐 **Honeypot-Based Cybersecurity Project** | Honeypot system designed to capture attacker activity, analyze network logs and identify suspicious behavior. | Python, Linux, Log Analysis, Networking Tools |
+| 🏥 **MedFusion AI – Healthcare Platform** | AI-powered healthcare platform for disease prediction, symptom analysis and health insights using machine learning. | Python, Flask, Machine Learning, Streamlit, HTML, CSS, JavaScript |
 
 ---
 
-## 📚 Currently Learning
+## 💼 Internship Experience
+
+### Android Development Intern
+**Jalgi Technologies Pvt. Ltd.**
+
+- Worked on Android application development using Java and XML.
+- Gained practical experience with Android Studio and mobile UI design.
+- Integrated Firebase Realtime Database into Android applications.
+- Strengthened practical software development and problem-solving skills.
+
+---
+
+## 🎓 Education
+
+| Qualification | Institution | Duration / Score |
+| :--- | :--- | :--- |
+| **B.E. Computer Engineering** | NBN Sinhgad Technical Institutes Campus, Pune (SPPU) | 2025 – 2028 (Pursuing) |
+| **Diploma in Computer Engineering** | Jayawantrao Sawant Polytechnic, Pune (MSBTE) | 2022 – 2025 · 89.66% |
+| **SSC** | Vishwakarma Vidyalaya, Pune | 2021 – 2022 · 87.20% |
+
+---
+
+## 📚 Technical Interests & Learning
 
 | Domain | Focus Areas |
 | :--- | :--- |
-| Artificial Intelligence & ML | Machine Learning and AI-powered applications |
-| Data Structures & Algorithms | Algorithms, optimization and problem solving |
-| Computer Networking | CCNA, network protocols, routing and switching |
-| Cybersecurity | Ethical hacking and security fundamentals |
-| Backend Development | APIs, databases and server-side development |
-| System Design | Software architecture and scalable systems |
+| 🤖 Artificial Intelligence & ML | Machine Learning, intelligent applications and data analysis |
+| 🌐 Computer Networking | TCP/IP, IP addressing, subnetting and network troubleshooting |
+| 🔐 Cybersecurity | Ethical hacking, log analysis, Linux and SIEM fundamentals |
+| 💻 Software Development | Web applications, backend development and Android development |
+| 💡 Data Structures & Algorithms | Problem solving and algorithmic thinking |
+| ⚙️ Workflow Automation | n8n and Python-based automation |
+| 🚀 Open Source | Collaborative development and practical contributions |
 
 ---
 
-## 🎓 Education & Technical Learning
+## 📖 Relevant Coursework
 
-| Education | Technical Learning |
-| :--- | :--- |
-| B.E. Computer Engineering (Pursuing) | Artificial Intelligence & Machine Learning |
-| Computer Engineering | Data Structures & Algorithms |
-| | Computer Networking (CCNA) |
-| | Cybersecurity & Ethical Hacking |
-| | Backend Development & System Design |
+- Data Structures & Algorithms
+- Operating Systems
+- Computer Networks
+- Database Management Systems
+- Web Technologies
 
 ---
 
 ## 🎯 Current Goals
 
 - 🧠 Build impactful AI-powered applications.
-- 💡 Strengthen problem-solving and algorithmic thinking.
-- 🔐 Develop expertise in Cybersecurity and Computer Networking.
-- 🖥️ Master Backend Development and System Design.
-- 🌍 Contribute meaningful projects to the open-source community.
-- 🚀 Build practical software solutions for real-world challenges.
+- 💻 Strengthen backend development and software engineering skills.
+- 🔐 Develop expertise in Networking and Cybersecurity.
+- 💡 Improve problem-solving and algorithmic thinking.
+- ⚙️ Explore intelligent workflow automation.
+- 🌍 Contribute to meaningful open-source projects.
+- 🚀 Build secure and scalable real-world software solutions.
 - 💼 Secure a Software Development Internship.
 
 ---
